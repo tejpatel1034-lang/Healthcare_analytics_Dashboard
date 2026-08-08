@@ -267,7 +267,7 @@ This project helped in understanding:
 
 Power BI Healthcare Analytics Dashboard Project
 
-Presention Video Link : https://drive.google.com/file/d/1sonefLsHlnGqyFgVly6JV7xWdYhjkDJN/view?usp=drive_link
+Presention Video Link : https://drive.google.com/file/d/1sonefLsHlnGqyFgVly6JV7xWdYhjkDJN/view?usp=sharing
 
 ---
 
